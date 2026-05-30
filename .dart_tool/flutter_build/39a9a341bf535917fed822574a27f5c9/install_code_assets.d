@@ -1,0 +1,1 @@
+ C:\\Users\\Sofia\\Documents\\Septimo\ Semestre\\App\ Moviles\\TallerMultiplataforma\\taller_multiplataforma\\HCI_Proyecto1B\\.dart_tool\\flutter_build\\39a9a341bf535917fed822574a27f5c9\\native_assets.json: 

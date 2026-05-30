@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "702735048425",
+    "project_id": "hci-analfabetizacion",
+    "storage_bucket": "hci-analfabetizacion.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:702735048425:android:8b4d4535a565271b27da78",
+        "android_client_info": {
+          "package_name": "com.hci.leo_aprende"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBCwdHDMP1hNYKMfJkF0JyArpEounXtZZg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
+
